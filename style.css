@@ -1,0 +1,77 @@
+.google{
+  text-align: center;
+  margin:auto;
+  width: 300px;
+  
+}
+.sign-up{
+  border-radius: 8px;
+  padding:12px;
+  font-weight: bold;
+border: 1px solid #ddd;
+  font-size: 14px;
+  width: 100%;
+  gap:10px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items:center ;
+  background-color: white;
+}
+.sign-up img{
+  
+  margin-left: 0px;
+  padding-left :0px;
+  width: 18px;
+  align-items: center;
+  text-align: center;
+}
+h2{
+margin: auto;
+align-items: center;
+text-align: center;
+padding-bottom: 20px;
+font-family: arial;
+padding-top: 40px;
+}
+label {
+  display: flex;
+  margin-top: 20px;
+  margin-bottom: 6px;
+  font-size: 14px;
+  margin-bottom: auto;
+  margin-top: 10px;
+}
+
+input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  width: 276px;
+  justify-content: center;
+  margin-top: 15px;
+  
+}
+.sign{
+ border-radius: 8px;
+  padding-left: 100px;
+  padding-right: 100px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  margin-top: 10px;
+  display: block;
+  border: 1px solid white;
+  color: white;
+  background-color: gray;
+  width: 100%;
+  cursor: pointer;
+}
+p{
+  font-family: arial;
+}
+a{
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: underline rgb(195, 194, 194);
+}
